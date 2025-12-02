@@ -8,12 +8,10 @@ terraform {
 }
 
 provider "snowflake" {
-  organization_name = "TRIUNIA"
-  account_name      = "ZUB37027"
-
-  user = var.snowflake_username
-  password = var.snowflake_password
-  role     = var.snowflake_role
+  account_name       = var.snowflake_account
+  user               = var.snowflake_user
+  password           = var.snowflake_password
+  role               = var.snowflake_role
 }
 
 # Example: Create a database
