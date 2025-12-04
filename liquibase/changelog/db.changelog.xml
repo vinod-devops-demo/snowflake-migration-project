@@ -32,4 +32,4 @@
     </addColumn>
     </changeSet>
 
-</databaseChangeLog>C:\Users\vkuma\Documents\snowflake-migration-projectgit push -u origin maingit push -u origin main
+</databaseChangeLog>C:\Users\vkuma\Documents\snowflake-migration-projectgit push -u origin maingit push -u origin maingit checkout -b maingit checkout -b main

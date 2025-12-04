@@ -8,6 +8,8 @@ terraform {
 }
 
 provider "snowflake" {
+  organization_name = "TRIUNIA"
+  account_name      = "ZUB37027"
   account_name       = var.snowflake_account
   user               = var.snowflake_user
   password           = var.snowflake_password
