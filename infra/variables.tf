@@ -1,4 +1,4 @@
-variable "snowflake_username" {
+variable "snowflake_user" {
   type = string
 }
 
